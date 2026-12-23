@@ -1,0 +1,5 @@
+* text=auto
+*.cmd -text
+*.ps1 -text
+DiskLens-Demo.html -text
+*.md text eol=lf

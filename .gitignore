@@ -1,0 +1,12 @@
+# Local report data and exports
+Reports/
+DiskLens-Report*/
+report.db*
+summary.json
+report-info.json
+data.js
+*.csv
+*.log
+*.zip
+Thumbs.db
+.DS_Store
